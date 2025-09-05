@@ -1,0 +1,354 @@
+@prefix : <http://liontegabriela.ro#> .
+@prefix schema: <http://schema.org/> .
+
+#restaurante
+
+:rest01 a schema:Restaurant ;
+  schema:name "Casa Mâncării" ;
+  schema:servesCuisine "românească" ;
+  schema:address [
+    a schema:PostalAddress ;
+    schema:addressLocality "Iași"
+  ] ;
+  schema:starRating [ 
+    a schema:Rating ;
+    schema:ratingValue 4.05
+  ] .
+
+:rest02 a schema:Restaurant ;
+  schema:name "Bistro Verona" ;
+  schema:servesCuisine "italiană" ;
+  schema:address [
+    a schema:PostalAddress ;
+    schema:addressLocality "Timișoara"
+  ] ;
+  schema:starRating [ 
+    a schema:Rating ;
+    schema:ratingValue 4.6
+  ] .
+
+:rest03 a schema:Restaurant ;
+  schema:name "Sabor Verde" ;
+  schema:servesCuisine "vegetariană" ;
+  schema:address [
+    a schema:PostalAddress ;
+    schema:addressLocality "Cluj-Napoca"
+  ] ;
+  schema:starRating [ 
+    a schema:Rating ;
+    schema:ratingValue 3.8
+  ] .
+
+:rest04 a schema:Restaurant ;
+  schema:name "Oliveto" ;
+  schema:servesCuisine "italiană" ;
+  schema:address [
+    a schema:PostalAddress ;
+    schema:addressLocality "Constanța"
+  ] ;
+  schema:starRating [ 
+    a schema:Rating ;
+    schema:ratingValue 3.8
+  ] .
+
+:rest05 a schema:Restaurant ;
+  schema:name "VerdeLine" ;
+  schema:servesCuisine "vegetariană" ;
+  schema:address [
+    a schema:PostalAddress ;
+    schema:addressLocality "Constanța"
+  ] ;
+  schema:starRating [ 
+    a schema:Rating ;
+    schema:ratingValue 3.8
+  ] .
+
+:rest06 a schema:Restaurant ;
+  schema:name "Tradiționalul de la Mare" ;
+  schema:servesCuisine "românească" ;
+  schema:address [
+    a schema:PostalAddress ;
+    schema:addressLocality "Constanța"
+  ] ;
+  schema:starRating [ 
+    a schema:Rating ;
+    schema:ratingValue 4.5
+  ] .
+
+:rest07 a schema:Restaurant ;
+  schema:name "Mama Cucina" ;
+  schema:servesCuisine "românească" ;
+  schema:address [
+    a schema:PostalAddress ;
+    schema:addressLocality "Cluj-Napoca"
+  ] ;
+  schema:starRating [ 
+    a schema:Rating ;
+    schema:ratingValue 4.0
+  ] .
+
+:rest08 a schema:Restaurant ;
+  schema:name "Urban Leaf" ;
+  schema:servesCuisine "vegetariană" ;
+  schema:address [
+    a schema:PostalAddress ;
+    schema:addressLocality "Iași"
+  ] ;
+  schema:starRating [ 
+    a schema:Rating ;
+    schema:ratingValue 4.3
+  ] .
+
+:rest09 a schema:Restaurant ;
+  schema:name "Cișmigiu Bistro" ;
+  schema:servesCuisine "românească" ;
+  schema:address [
+    a schema:PostalAddress ;
+    schema:addressLocality "București"
+  ] ;
+  schema:starRating [ 
+    a schema:Rating ;
+    schema:ratingValue 4.9
+  ] .
+  
+ #recenzii
+ 
+:rev01 a schema:Review ;
+  schema:author [ 
+    a schema:Person ;
+    schema:name "Ana Maria" 
+  ] ;
+  schema:reviewBody "Servire rapidă și mâncare gustoasă" ;
+  schema:reviewRating [
+	a schema:Rating ; 
+	schema:ratingValue 4.8 
+	] ;
+  schema:itemReviewed :rest01 .
+  
+:rev02 a schema:Review ;
+  schema:author [ 
+    a schema:Person ;
+    schema:name "Dan Popescu" 
+  ] ;
+  schema:reviewBody "Porții mici, dar aromă excelentă" ;
+  schema:reviewRating [
+	a schema:Rating ; 
+	schema:ratingValue 3.9 
+	] ;
+  schema:itemReviewed :rest01 .
+  
+:rev03 a schema:Review ;
+  schema:author [ 
+    a schema:Person ;
+    schema:name "Ioana Munteanu" 
+  ] ;
+  schema:reviewBody "Super atmosferă, revin sigur!" ;
+  schema:reviewRating [
+	a schema:Rating ; 
+	schema:ratingValue 5.0 
+	] ;
+  schema:itemReviewed :rest02 .
+
+:rev04 a schema:Review ;
+  schema:author [ 
+    a schema:Person ;
+    schema:name "Cristian Radu" 
+  ] ;
+  schema:reviewBody "Meniu variat și deserturi bune" ;
+  schema:reviewRating [ 
+	a schema:Rating ; 
+	schema:ratingValue 4.2 
+	] ;
+  schema:itemReviewed :rest02 .
+  
+:rev05 a schema:Review ;
+  schema:author [ 
+    a schema:Person ;
+    schema:name "Cristian Radu" 
+  ] ;
+  schema:reviewBody "Cel mai bun loc pentru o seară romantică" ;
+  schema:reviewRating [ 
+	a schema:Rating ; 
+	schema:ratingValue 5.0 
+	] ;
+  schema:itemReviewed :rest02 .
+  
+:rev06 a schema:Review ;
+  schema:author [ 
+    a schema:Person ;
+    schema:name "George Ionescu" 
+  ] ;
+  schema:reviewBody "Prea aglomerat la prânz" ;
+  schema:reviewRating [ 
+	a schema:Rating ; 
+	schema:ratingValue 3.5 
+	] ;
+  schema:itemReviewed :rest03 .
+  
+:rev07 a schema:Review ;
+  schema:author [ 
+    a schema:Person ;
+    schema:name "George Ionescu" 
+  ] ;
+  schema:reviewBody "Salatele sunt foarte proaspete" ;
+  schema:reviewRating [ 
+	a schema:Rating ; 
+	schema:ratingValue 4.1 
+	] ;
+  schema:itemReviewed :rest03 .
+  
+:rev08 a schema:Review ;
+  schema:author [ 
+    a schema:Person ;
+    schema:name "Ioana Munteanu" 
+  ] ;
+  schema:reviewBody "Ciorba a fost excelentă" ;
+  schema:reviewRating [ 
+	a schema:Rating ; 
+	schema:ratingValue 4.4 
+	] ;
+  schema:itemReviewed :rest04 .
+
+:rev09 a schema:Review ;
+  schema:author [ 
+    a schema:Person ;
+    schema:name "Cristian Radu" 
+  ] ;
+  schema:reviewBody "Mâncare ok, nimic special" ;
+  schema:reviewRating [ 
+	a schema:Rating ; 
+	schema:ratingValue 3.2 
+	] ;
+  schema:itemReviewed :rest04 .
+  
+:rev10 a schema:Review ;
+  schema:author [ 
+    a schema:Person ;
+    schema:name "Marius Anton" 
+  ] ;
+  schema:reviewBody "Atmosferă plăcută și mâncare sănătoasă" ;
+  schema:reviewRating [ 
+	a schema:Rating ; 
+	schema:ratingValue 4.1 
+	] ;
+  schema:itemReviewed :rest05 .
+
+:rev11 a schema:Review ;
+  schema:author [ 
+    a schema:Person ;
+    schema:name "Larisa Dumitru" 
+  ] ;
+  schema:reviewBody "Prețuri bune, dar porții mici" ;
+  schema:reviewRating [ 
+	a schema:Rating ; 
+	schema:ratingValue 3.5 
+	] ;
+  schema:itemReviewed :rest05 .
+  
+:rev12 a schema:Review ;
+  schema:author [ 
+    a schema:Person ;
+    schema:name "Mircea Dobre" 
+  ] ;
+  schema:reviewBody "Rețete tradiționale excelente" ;
+  schema:reviewRating [ 
+	a schema:Rating ; 
+	schema:ratingValue 5.0 
+	] ;
+  schema:itemReviewed :rest06 .
+
+:rev13 a schema:Review ;
+  schema:author [ 
+    a schema:Person ;
+    schema:name "Alexandru Popa" 
+  ] ;
+  schema:reviewBody "Loc ideal pentru o masă de familie" ;
+  schema:reviewRating [ 
+	a schema:Rating ; 
+	schema:ratingValue 4.0 
+	] ;
+  schema:itemReviewed :rest06 .
+  
+:rev14 a schema:Review ;
+  schema:author [ 
+    a schema:Person ;
+    schema:name "Raluca Andrei" 
+  ] ;
+  schema:reviewBody "Mâncare bună, dar cam scump" ;
+  schema:reviewRating [ 
+	a schema:Rating ; 
+	schema:ratingValue 4.0 
+	] ;
+  schema:itemReviewed :rest07 .
+  
+:rev15 a schema:Review ;
+  schema:author [ 
+    a schema:Person ;
+    schema:name "Dan Popescu" 
+  ] ;
+  schema:reviewBody "Timp mare de așteptare" ;
+  schema:reviewRating [ 
+	a schema:Rating ; 
+	schema:ratingValue 2.8 
+	] ;
+  schema:itemReviewed :rest07 .
+  
+:rev16 a schema:Review ;
+  schema:author [ 
+    a schema:Person ;
+    schema:name "Ana Maria" 
+  ] ;
+  schema:reviewBody "Cel mai bun restaurant vegetarian" ;
+  schema:reviewRating [ 
+	a schema:Rating ; 
+	schema:ratingValue 5.0 
+	] ;
+  schema:itemReviewed :rest08 .
+  
+:rev17 a schema:Review ;
+  schema:author [ 
+    a schema:Person ;
+    schema:name "Raluca Andrei" 
+  ] ;
+  schema:reviewBody "Porții mari și servire ok" ;
+  schema:reviewRating [ 
+	a schema:Rating ; 
+	schema:ratingValue 4.3 
+	] ;
+  schema:itemReviewed :rest08 .
+
+:rev18 a schema:Review ;
+  schema:author [ 
+    a schema:Person ;
+    schema:name "Ana Maria" 
+  ] ;
+  schema:reviewBody "Nu recomand supa" ;
+  schema:reviewRating [ 
+	a schema:Rating ; 
+	schema:ratingValue 2.5 
+	] ;
+  schema:itemReviewed :rest08 .
+  
+:rev19 a schema:Review ;
+  schema:author [ 
+    a schema:Person ;
+    schema:name "Dan Popescu" 
+  ] ;
+  schema:reviewBody "Rețete tradiționale excelente" ;
+  schema:reviewRating [ 
+	a schema:Rating ; 
+	schema:ratingValue 4.6 
+	] ;
+  schema:itemReviewed :rest09 .
+
+:rev20 a schema:Review ;
+  schema:author [ 
+    a schema:Person ;
+    schema:name "Ioana Munteanu" 
+  ] ;
+  schema:reviewBody "Foarte bună mâncarea, servire rapidă" ;
+  schema:reviewRating [ 
+	a schema:Rating ; 
+	schema:ratingValue 4.9 
+	] ;
+  schema:itemReviewed :rest09 .

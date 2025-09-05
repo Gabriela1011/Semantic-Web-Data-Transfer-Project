@@ -1,0 +1,27 @@
+{
+  "restaurants": [
+    {
+      "id": 4,
+      "name": "Hanul Haiducilor",
+      "cuisine": "românească",
+      "locality": "Suceava",
+      "rating": "4.6"
+    }
+  ],
+  "reviews": [
+    {
+      "id": 3,
+      "author": "Marius Gheorghe",
+      "review": "Mâncare autentică și porții generoase!",
+      "reviewRating": "4.7",
+      "restaurant_id": 4
+    },
+    {
+      "id": 4,
+      "author": "Andreea Vasile",
+      "review": "Porții mari și gustoase, recomand cu încredere!",
+      "reviewRating": "4.5",
+      "restaurant_id": 4
+    }
+  ]
+}

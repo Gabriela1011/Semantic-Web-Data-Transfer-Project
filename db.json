@@ -1,0 +1,202 @@
+{
+  "restaurants": [
+    {
+      "name": "Bistro Verona",
+      "cuisine": "italiană",
+      "locality": "Timișoara",
+      "rating": "4.6",
+      "id": 1
+    },
+    {
+      "name": "Bistro Verona",
+      "cuisine": "italiană",
+      "locality": "Timișoara",
+      "rating": "4.6",
+      "id": 2
+    },
+    {
+      "name": "Bistro Verona",
+      "cuisine": "italiană",
+      "locality": "Timișoara",
+      "rating": "4.6",
+      "id": 3
+    },
+    {
+      "name": "Casa Mâncării",
+      "cuisine": "românească",
+      "locality": "Iași",
+      "rating": "4.05",
+      "id": 4
+    },
+    {
+      "name": "Casa Mâncării",
+      "cuisine": "românească",
+      "locality": "Iași",
+      "rating": "4.05",
+      "id": 5
+    },
+    {
+      "name": "Cișmigiu Bistro",
+      "cuisine": "românească",
+      "locality": "București",
+      "rating": "4.9",
+      "id": 6
+    },
+    {
+      "name": "Cișmigiu Bistro",
+      "cuisine": "românească",
+      "locality": "București",
+      "rating": "4.9",
+      "id": 7
+    },
+    {
+      "name": "Mama Cucina",
+      "cuisine": "românească",
+      "locality": "Cluj-Napoca",
+      "rating": "4.0",
+      "id": 8
+    },
+    {
+      "name": "Mama Cucina",
+      "cuisine": "românească",
+      "locality": "Cluj-Napoca",
+      "rating": "4.0",
+      "id": 9
+    },
+    {
+      "name": "Tradiționalul de la Mare",
+      "cuisine": "românească",
+      "locality": "Constanța",
+      "rating": "4.5",
+      "id": 10
+    },
+    {
+      "name": "Tradiționalul de la Mare",
+      "cuisine": "românească",
+      "locality": "Constanța",
+      "rating": "4.5",
+      "id": 11
+    },
+    {
+      "name": "Urban Leaf",
+      "cuisine": "vegetariană",
+      "locality": "Iași",
+      "rating": "4.3",
+      "id": 12
+    },
+    {
+      "name": "Urban Leaf",
+      "cuisine": "vegetariană",
+      "locality": "Iași",
+      "rating": "4.3",
+      "id": 13
+    },
+    {
+      "name": "Urban Leaf",
+      "cuisine": "vegetariană",
+      "locality": "Iași",
+      "rating": "4.3",
+      "id": 14
+    }
+  ],
+  "reviews": [
+    {
+      "author": "Cristian Radu",
+      "review": "Cel mai bun loc pentru o seară romantică",
+      "reviewRating": "5.0",
+      "restaurantId": 3,
+      "id": 1
+    },
+    {
+      "author": "Cristian Radu",
+      "review": "Meniu variat și deserturi bune",
+      "reviewRating": "4.2",
+      "restaurantId": 3,
+      "id": 2
+    },
+    {
+      "author": "Ioana Munteanu",
+      "review": "Super atmosferă, revin sigur!",
+      "reviewRating": "5.0",
+      "restaurantId": 3,
+      "id": 3
+    },
+    {
+      "author": "Ana Maria",
+      "review": "Servire rapidă și mâncare gustoasă",
+      "reviewRating": "4.8",
+      "restaurantId": 5,
+      "id": 4
+    },
+    {
+      "author": "Dan Popescu",
+      "review": "Porții mici, dar aromă excelentă",
+      "reviewRating": "3.9",
+      "restaurantId": 5,
+      "id": 5
+    },
+    {
+      "author": "Dan Popescu",
+      "review": "Rețete tradiționale excelente",
+      "reviewRating": "4.6",
+      "restaurantId": 7,
+      "id": 6
+    },
+    {
+      "author": "Ioana Munteanu",
+      "review": "Foarte bună mâncarea, servire rapidă",
+      "reviewRating": "4.9",
+      "restaurantId": 7,
+      "id": 7
+    },
+    {
+      "author": "Dan Popescu",
+      "review": "Timp mare de așteptare",
+      "reviewRating": "2.8",
+      "restaurantId": 9,
+      "id": 8
+    },
+    {
+      "author": "Raluca Andrei",
+      "review": "Mâncare bună, dar cam scump",
+      "reviewRating": "4.0",
+      "restaurantId": 9,
+      "id": 9
+    },
+    {
+      "author": "Alexandru Popa",
+      "review": "Loc ideal pentru o masă de familie",
+      "reviewRating": "4.0",
+      "restaurantId": 11,
+      "id": 10
+    },
+    {
+      "author": "Mircea Dobre",
+      "review": "Rețete tradiționale excelente",
+      "reviewRating": "5.0",
+      "restaurantId": 11,
+      "id": 11
+    },
+    {
+      "author": "Ana Maria",
+      "review": "Cel mai bun restaurant vegetarian",
+      "reviewRating": "5.0",
+      "restaurantId": 14,
+      "id": 12
+    },
+    {
+      "author": "Ana Maria",
+      "review": "Nu recomand supa",
+      "reviewRating": "2.5",
+      "restaurantId": 14,
+      "id": 13
+    },
+    {
+      "author": "Raluca Andrei",
+      "review": "Porții mari și servire ok",
+      "reviewRating": "4.3",
+      "restaurantId": 14,
+      "id": 14
+    }
+  ]
+}
